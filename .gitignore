@@ -1,0 +1,15 @@
+# Python environments and generated files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated or user-provided PDFs
+output/*
+!output/.gitkeep
+*.pdf
+
+# Local configuration and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+.vscode/
